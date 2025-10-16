@@ -1,0 +1,109 @@
+.header {
+  height: 55px;
+  display: flex;
+  margin-bottom: 20px;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  z-index: 1000;
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+  margin-right: 60px;
+  width: 150px;
+  justify-content: space-between;
+  margin-left: 16px;
+}
+
+.hamburger-menu {
+  width: 40px;
+}
+
+.yt-logo {
+  width: 100px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.middle-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  margin: 0 15px;
+  justify-content: center;
+}
+
+.search-bar {
+  flex: 1;
+  max-width: 500px;
+  height: 36px;
+  border-radius: 20px 0 0 20px;
+  border: rgba(192, 192, 192) 1px solid;
+  box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+  padding: 0 15px;
+  font-size: 16px;
+  width: 0;
+}
+
+.search-bar::placeholder {
+  font-family: Roboto, Arial;
+  font-size: 16px;
+}
+
+.search-button {
+  background-color: rgb(240, 240, 240);
+  height: 38px;
+  border-radius: 0 20px 20px 0;
+  border: rgba(128, 128, 128, 0.646) 1px solid;
+  margin-left: -1px;
+  width: 50px;
+}
+
+.search-icon {
+  width: 30px;
+}
+
+.voice-search-button {
+  background-color: rgb(240, 240, 240);
+  border: none;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  margin-left: 15px;
+}
+
+.voice-search-icon {
+  width: 20px;
+}
+
+.right-section {
+  width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 16px;
+}
+
+.create-button {
+  background-color: rgb(240, 240, 240);
+  border: none;
+  height: 35px;
+  width: 80px;
+  border-radius: 18px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.bell-icon {
+  width: 30px;
+}
+
+.current-user-picture {
+  width: 24px;
+  border-radius: 50%;
+}
